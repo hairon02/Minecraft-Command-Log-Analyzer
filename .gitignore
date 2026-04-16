@@ -1,0 +1,15 @@
+# Logs de Minecraft
+latest.log
+*.log
+
+# Reportes generados
+reporte_*.txt
+
+# Logs de envíos
+envios.log
+
+# Archivos temporales o de sistema
+.DS_Store
+*.swp
+
+.env
